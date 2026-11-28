@@ -1,145 +1,139 @@
-                                 *ADAI   *ALLE   *ANDE   *BALL   *BARR   *BATH 
+                                 *ADAI   *ALLE   *ANDE   *BALL   *BARR   *BATH
  McCain & Palin                   5,512   5,258   6,885   2,537  11,133   2,234 
  Obama & Biden                    1,668   2,024   3,462   1,427   5,434   2,210 
  Nader & Gonzalez                    64      63     126      67     147      65 
  Baldwin & Thornsberry               29      23      30      15      49      17 
  Barr & Root                         25      22      49      14      44      17 
                                                                                 
-                                  *BELL   *BOON   *BOUR   *BOYD   *BOYL   *BRAC 
+                                  *BELL   *BOON   *BOUR   *BOYD   *BOYL   *BRAC
  McCain & Palin                   6,681  33,812   4,820  11,430   7,701   2,066 
  Obama & Biden                    2,782  16,292   3,385   8,886   4,769   1,241 
  Nader & Gonzalez                    97     284      81     211      96      49 
  Baldwin & Thornsberry               13     159      11      77      27      25 
  Barr & Root                         25     227      33      66      42      18 
                                                                                 
-                                  *BREA   *BREC   *BULL   *BUTL   *CALD   *CALL 
+                                  *BREA   *BREC   *BULL   *BUTL   *CALD   *CALL
  McCain & Palin                   2,671   5,281  20,102   3,696   3,866   8,991 
  Obama & Biden                    2,205   3,110  10,177   1,555   2,212   6,165 
  Nader & Gonzalez                    90      84     275      32      82     140 
  Baldwin & Thornsberry               32      20      85      12      18      51 
  Barr & Root                         32      27      87      12      21      57 
                                                                                 
-                                  *CAMP   *CARL   *CARR   *CART   *CASE   *CHRI 
+                                  *CAMP   *CARL   *CARR   *CART   *CASE   *CHRI
  McCain & Palin                  24,046   1,699   2,032   5,252   4,679  13,699 
  Obama & Biden                   15,622     879   1,716   4,316   1,219   8,880 
  Nader & Gonzalez                   343      29      60     149      26     119 
  Baldwin & Thornsberry               83       5       8      49      17      45 
  Barr & Root                        203       5      19      47      16      35 
                                                                                 
-                                  *CLAR   *CLAY   *CLIN   *CRIT   *CUMB   *DAVI 
+                                  *CLAR   *CLAY   *CLIN   *CRIT   *CUMB   *DAVI
  McCain & Palin                   9,664   5,710   3,366   2,604   2,056  23,692 
  Obama & Biden                    5,749   1,552     761   1,254     697  19,282 
  Nader & Gonzalez                   123      54      27      40      25     408 
  Baldwin & Thornsberry               47      22       7      12      11      97 
  Barr & Root                         45      26      11      20       8     143 
                                                                                 
-                                  *EDMO   *ELLI   *ESTI   *FAYE   *FLEM   *FLOY 
+                                  *EDMO   *ELLI   *ESTI   *FAYE   *FLEM   *FLOY
  McCain & Palin                   3,562     902   3,685  59,884   3,432   7,741 
  Obama & Biden                    1,652   1,535   1,555  66,042   2,279   7,530 
  Nader & Gonzalez                    41      53      52     798      76     272 
  Baldwin & Thornsberry               12      17      13     320      19      68 
  Barr & Root                          3       8       9     595      26      48 
                                                                                 
-                                  *FRAN   *FULT   *GALL   *GARR   *GRAN   *GRAV 
+                                  *FRAN   *FULT   *GALL   *GARR   *GRAN   *GRAV
  McCain & Palin                  11,911   1,530   1,840   5,118   5,510  10,056 
  Obama & Biden                   11,767   1,238   1,278   2,012   3,112   5,843 
  Nader & Gonzalez                   250      30      47      55      79     179 
  Baldwin & Thornsberry               73      16      13      16      24      43 
  Barr & Root                         78      11      15       9      29      34 
                                                                                 
-                                  *GRAY   *GREE   *GREU   *HANC   *HARD   *HARL 
+                                  *GRAY   *GREE   *GREU   *HANC   *HARD   *HARL
  McCain & Palin                   6,605   3,785   8,849   1,928  23,896   7,165 
  Obama & Biden                    3,154   1,204   6,621   2,135  15,650   2,586 
  Nader & Gonzalez                   100      60     187      52     275     116 
  Baldwin & Thornsberry               22      18      72      16      74      22 
  Barr & Root                         22      12      69      13      95      25 
                                                                                 
-                                  *HARR   *HART   *HEND   *HENR   *HICK   *HOPK 
+                                  *HARR   *HART   *HEND   *HENR   *HICK   *HOPK
  McCain & Palin                   4,520   4,397   9,523   4,081   1,406  11,916 
  Obama & Biden                    2,916   2,290  10,049   2,725     812   7,104 
  Nader & Gonzalez                   101      84     174      81      17     220 
  Baldwin & Thornsberry               30      25      53       9       5      46 
  Barr & Root                         23      22      62      23      10      62 
                                                                                 
-                                  *JACK   *JEFF   *JESS   *JOHN   *KENT   *KNOT 
+                                  *JACK   *JEFF   *JESS   *JOHN   *KENT   *KNOT
  McCain & Palin                   4,407 153,957  13,711   5,948  40,714   3,070 
  Obama & Biden                      743 196,435   6,236   2,407  26,480   2,612 
  Nader & Gonzalez                    36   2,169     134      79     513      86 
  Baldwin & Thornsberry               20     481      47      42     144      30 
  Barr & Root                         18     850      86      41     362      22 
                                                                                 
-                                  *KNOX   *LARU   *LAUR   *LAWR   *LEE    *LESL 
+                                  *KNOX   *LARU   *LAUR   *LAWR   *LEE    *LESL
  McCain & Palin                   8,150   4,153  17,660   3,503   1,978   3,574 
  Obama & Biden                    3,074   1,913   4,618   2,036     752     766 
  Nader & Gonzalez                   101      64     128      74      20      24 
  Baldwin & Thornsberry               29      28      39      15      15      22 
  Barr & Root                         35      20      55      21       8      11 
                                                                                 
-                                  *LETC   *LEWI   *LINC   *LIVI   *LOGA   *LYON 
+                                  *LETC   *LEWI   *LINC   *LIVI   *LOGA   *LYON
  McCain & Palin                   5,367   3,213   6,273   2,890   6,925   2,220 
  Obama & Biden                    2,623   1,510   2,752   1,622   3,811   1,577 
  Nader & Gonzalez                   163      38      63      58     100      39 
  Baldwin & Thornsberry               55      11      35      12      31      13 
  Barr & Root                         27      19      28      11      23       6 
                                                                                 
-                                  *MCCK   *MCCR   *MCLE   *MADI   *MAGO   *MARI 
+                                  *MCCK   *MCCR   *MCLE   *MADI   *MAGO   *MARI
  McCain & Palin                  19,043   4,078   2,386  19,694   2,434   3,842 
  Obama & Biden                   11,285   1,258   1,963  12,392   2,105   3,596 
  Nader & Gonzalez                   237      40      47     245      63     131 
  Baldwin & Thornsberry              109      16      12      97      24      20 
  Barr & Root                         80      15      14     109      25      26 
                                                                                 
-                                  *MARS   *MART   *MASO   *MEAD   *MENI   *MERC 
+                                  *MARS   *MART   *MASO   *MEAD   *MENI   *MERC
  McCain & Palin                   9,512   2,824   4,102   6,691   1,155   6,781 
  Obama & Biden                    5,683     808   2,891   4,343   1,276   3,159 
  Nader & Gonzalez                   185      32      83     116      38      70 
  Baldwin & Thornsberry               52      11      22      23      12      27 
  Barr & Root                         55      17      23      33       8      23 
                                                                                 
-                                  *METC   *MONR   *MONT   *MORG   *MUHL   *NELS 
+                                  *METC   *MONR   *MONT   *MORG   *MUHL   *NELS
  McCain & Palin                   2,734   3,537   5,947   2,396   6,447  10,139 
  Obama & Biden                    1,350   1,067   4,234   1,879   6,221   7,654 
  Nader & Gonzalez                    71      31     119      62     149     207 
  Baldwin & Thornsberry               25      16      12      27      38      90 
  Barr & Root                         19      14      19      15      34      56 
                                                                                 
-                                  *NICH   *OHIO   *OLDH   *OWEN   *OWSL   *PEND 
+                                  *NICH   *OHIO   *OLDH   *OWEN   *OWSL   *PEND
  McCain & Palin                   1,634   5,687  18,997   2,969   1,279   3,676 
  Obama & Biden                    1,272   4,059  10,000   1,694     381   2,027 
  Nader & Gonzalez                    38     126     145      59      20      60 
  Baldwin & Thornsberry               15      31      74       9       3      24 
  Barr & Root                         11      35     100      20       3      15 
                                                                                 
-                                  *PERR   *PIKE   *POWE   *PULA   *ROBE   *ROCK 
+                                  *PERR   *PIKE   *POWE   *PULA   *ROBE   *ROCK
  McCain & Palin                   6,762  12,655   2,837  19,862     533   4,757 
  Obama & Biden                    3,444   9,525   2,065   5,590     451   1,410 
  Nader & Gonzalez                   119     298      44     168      23      71 
  Baldwin & Thornsberry               23      71      13      70       5      16 
  Barr & Root                         27      94      13      76       3      20 
                                                                                 
-                                  *ROWA   *RUSS   *SCOT   *SHEL   *SIMP   *SPEN 
+                                  *ROWA   *RUSS   *SCOT   *SHEL   *SIMP   *SPEN
  McCain & Palin                   3,907   5,779  11,782  11,451   4,437   5,378 
  Obama & Biden                    4,074   1,569   7,712   6,871   2,775   2,519 
  Nader & Gonzalez                   101      81     123     118      58      73 
  Baldwin & Thornsberry               30      20      53      41      15      48 
  Barr & Root                         42      26      60      59      24      31 
                                                                                 
-                                  *TAYL   *TODD   *TRIG   *TRIM   *UNIO   *WARR 
+                                  *TAYL   *TODD   *TRIG   *TRIM   *UNIO   *WARR
  McCain & Palin                   7,568   3,336   4,189   2,239   3,120  25,993 
  Obama & Biden                    3,165   1,543   2,246   1,484   2,804  17,669 
  Nader & Gonzalez                    87      39      49      44      76     247 
  Baldwin & Thornsberry               19      11      20      19      20      98 
  Barr & Root                         21      12      23      26      14     138 
                                                                                 
-                                  *WASH   *WAYN   *WEBS   *WHIT   *WOLF   *WOOD 
+                                  *WASH   *WAYN   *WEBS   *WHIT   *WOLF   *WOOD
  McCain & Palin                   3,305   4,868   3,037  10,015   1,408   7,130 
  Obama & Biden                    1,890   2,201   2,390   3,484   1,493   5,027 
  Nader & Gonzalez                    47      81      77     118      39      79 
  Baldwin & Thornsberry               21      19      16      35      15      16 
- Barr & Root                         12      27      20      52      13      45 
-                                                                                
- McCain & Palin                1,048,462                                        
- Obama & Biden                   751,985                                        
- Nader & Gonzalez                 15,378                                        
- Baldwin & Thornsberry             4,694                                        
- Barr & Root                       5,989
+ Barr & Root                         12      27      20      52      13      45
