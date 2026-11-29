@@ -1,0 +1,139 @@
+                                  *ADAI   *ALLE   *ANDE   *BALL   *BARR   *BATH 
+ Bush & Cheney                    5,628   5,202   6,363   2,389  10,822   2,269 
+ Kerry & Edwards                  1,764   1,923   3,141   1,759   5,216   2,608 
+ Peroutka & Baldwin                   6       6       9       9      19      10 
+ Nader & Camejo                      35      28      62      15      63      29 
+ Badnarik & Campagna                 14       4      16       5      20       3 
+                                                                                
+                                  *BELL   *BOON   *BOUR   *BOYD   *BOYL   *BRAC 
+ Bush & Cheney                    6,722  32,329   4,953  11,501   7,764   2,363 
+ Kerry & Edwards                  4,210  12,391   3,198  10,132   4,646   1,213 
+ Peroutka & Baldwin                  10      99      10      26      16       9 
+ Nader & Camejo                      48     189      46      99      52      19 
+ Badnarik & Campagna                 12      74      10      19      12       6 
+                                                                                
+                                  *BREA   *BREC   *BULL   *BUTL   *CALD   *CALL 
+ Bush & Cheney                    2,542   5,580  19,433   4,109   4,066   9,293 
+ Kerry & Edwards                  3,327   2,884   9,043   1,436   2,245   5,728 
+ Peroutka & Baldwin                  27      13      17       6       8      12 
+ Nader & Camejo                      35      38     106      20      23      96 
+ Badnarik & Campagna                 13       5      28       7       7      16 
+                                                                                
+                                  *CAMP   *CARL   *CARR   *CART   *CASE   *CHRI 
+ Bush & Cheney                   25,540   1,734   2,175   5,422   5,109  13,935 
+ Kerry & Edwards                 14,253   1,102   1,688   5,577   1,174   6,970 
+ Peroutka & Baldwin                  63       1       5      27       6      22 
+ Nader & Camejo                     211       7      25      72      22      74 
+ Badnarik & Campagna                108       1       4      19      10      14 
+                                                                                
+                                  *CLAR   *CLAY   *CLIN   *CRIT   *CUMB   *DAVI 
+ Bush & Cheney                    9,540   5,726   3,369   2,726   2,356  25,372 
+ Kerry & Edwards                  5,661   1,901     952   1,438     848  15,788 
+ Peroutka & Baldwin                  23      21       7       3       7      62 
+ Nader & Camejo                      69      31      19      21      18     211 
+ Badnarik & Campagna                 24       8       5       2      10      50 
+                                                                                
+                                  *EDMO   *ELLI   *ESTI   *FAYE   *FLEM   *FLOY 
+ Bush & Cheney                    3,595     871   3,633  66,406   3,749   6,612 
+ Kerry & Edwards                  1,856   2,064   1,907  57,994   2,406  11,132 
+ Peroutka & Baldwin                   7       5       3     126      14      34 
+ Nader & Camejo                      17      15      24     750      29      88 
+ Badnarik & Campagna                  6       2       8     300       5      19 
+                                                                                
+                                  *FRAN   *FULT   *GALL   *GARR   *GRAN   *GRAV 
+ Bush & Cheney                   12,281   1,527   1,869   4,784   5,951   9,903 
+ Kerry & Edwards                 11,620   1,340   1,188   1,841   2,818   6,206 
+ Peroutka & Baldwin                  38       6       4       7       5      30 
+ Nader & Camejo                     160      15       7      18      44      82 
+ Badnarik & Campagna                 34       2       5       8       6       8 
+                                                                                
+                                  *GRAY   *GREE   *GREU   *HANC   *HARD   *HARL 
+ Bush & Cheney                    7,170   3,866   8,696   2,286  24,627   6,659 
+ Kerry & Edwards                  2,905   1,312   7,630   1,709  11,507   4,332 
+ Peroutka & Baldwin                  15       4      28      11      45      14 
+ Nader & Camejo                      39      14      62      19     207      59 
+ Badnarik & Campagna                 14      10      19       4      55       6 
+                                                                                
+                                  *HARR   *HART   *HEND   *HENR   *HICK   *HOPK 
+ Bush & Cheney                    4,855   4,269  10,467   4,094   1,395  12,314 
+ Kerry & Edwards                  2,807   2,470   8,101   2,366     926   6,420 
+ Peroutka & Baldwin                   9       8      26       8       5      16 
+ Nader & Camejo                      48      31      87      24      15      75 
+ Badnarik & Campagna                 12       6      20       7       1      18 
+                                                                                
+                                  *JACK   *JEFF   *JESS   *JOHN   *KENT   *KNOT 
+ Bush & Cheney                    4,369 164,566  12,972   5,940  43,664   2,648 
+ Kerry & Edwards                    769 170,158   5,476   3,288  22,834   4,685 
+ Peroutka & Baldwin                   8     257      25      23      85      36 
+ Nader & Camejo                      21   1,784      77      45     391      23 
+ Badnarik & Campagna                 11     585      30       8     149       2 
+                                                                                
+                                  *KNOX   *LARU   *LAUR   *LAWR   *LEE    *LESL 
+ Bush & Cheney                    8,108   4,111  16,819   3,755   2,018   3,661 
+ Kerry & Edwards                  3,822   1,823   5,297   2,705     878   1,266 
+ Peroutka & Baldwin                  19       5      35       5       5       8 
+ Nader & Camejo                      68      27      85      41      14      23 
+ Badnarik & Campagna                 11       2      28       7       5       6 
+                                                                                
+                                  *LETC   *LEWI   *LINC   *LIVI   *LOGA   *LYON 
+ Bush & Cheney                    4,801   3,778   5,996   2,675   6,815   2,132 
+ Kerry & Edwards                  4,192   1,667   2,796   2,007   3,768   1,769 
+ Peroutka & Baldwin                  17       6      22       7      14       2 
+ Nader & Camejo                      41      26      35      14      32      19 
+ Badnarik & Campagna                 14       7      14       3      15       3 
+                                                                                
+                                  *MCCK   *MCCR   *MCLE   *MADI   *MAGO   *MARI 
+ Bush & Cheney                   18,218   4,121   2,584  18,922   2,836   3,905 
+ Kerry & Edwards                 11,361   1,530   1,823  11,525   2,843   3,399 
+ Peroutka & Baldwin                  57       6       6      34      13      10 
+ Nader & Camejo                     119      28      22     178      19      35 
+ Badnarik & Campagna                 42       8              48       7       5 
+                                                                                
+                                  *MARS   *MART   *MASO   *MEAD   *MENI   *MERC 
+ Bush & Cheney                    9,049   2,996   4,381   7,152   1,215   6,745 
+ Kerry & Edwards                  6,383   1,504   2,644   3,724   1,284   3,224 
+ Peroutka & Baldwin                  19      10       7      11      10       9 
+ Nader & Camejo                      54      24      36      49      12      47 
+ Badnarik & Campagna                 16       5      11      15       7       3 
+                                                                                
+                                  *METC   *MONR   *MONT   *MORG   *MUHL   *NELS 
+ Bush & Cheney                    2,645   4,657   5,647   2,682   6,749  10,161 
+ Kerry & Edwards                  1,472   1,158   4,506   2,532   6,636   6,524 
+ Peroutka & Baldwin                   5       6       6      12      16      27 
+ Nader & Camejo                      30      16      62      34      62     111 
+ Badnarik & Campagna                  5       6       9      12      16      21 
+                                                                                
+                                  *NICH   *OHIO   *OLDH   *OWEN   *OWSL   *PEND 
+ Bush & Cheney                    1,700   6,311  18,801   3,084   1,558   4,045 
+ Kerry & Edwards                  1,332   3,627   8,080   1,615     430   1,940 
+ Peroutka & Baldwin                   8      13      36       5       2      10 
+ Nader & Camejo                      15      69     151      28       8      24 
+ Badnarik & Campagna                  4       8      64       9       1       6 
+                                                                                
+                                  *PERR   *PIKE   *POWE   *PULA   *ROBE   *ROCK 
+ Bush & Cheney                    6,187  12,611   2,687  19,535     670   4,804 
+ Kerry & Edwards                  5,400  14,002   2,249   5,829     413   1,320 
+ Peroutka & Baldwin                  11      26       6      22       1      10 
+ Nader & Camejo                      50     106      15     107       5      29 
+ Badnarik & Campagna                  7      25       3      23       1       3 
+                                                                                
+                                  *ROWA   *RUSS   *SCOT   *SHEL   *SIMP   *SPEN 
+ Bush & Cheney                    4,063   6,009  10,600  10,909   4,273   4,816 
+ Kerry & Edwards                  4,556   1,772   6,325   5,277   2,730   1,970 
+ Peroutka & Baldwin                  13       5      21      16       7       5 
+ Nader & Camejo                      56      25      86      83      26      26 
+ Badnarik & Campagna                 18      10      18      28       7       5 
+                                                                                
+                                  *TAYL   *TODD   *TRIG   *TRIM   *UNIO   *WARR 
+ Bush & Cheney                    7,247   3,242   4,023   2,332   3,534  25,100 
+ Kerry & Edwards                  2,979   1,491   2,046   1,428   2,398  14,326 
+ Peroutka & Baldwin                  11       5       7       6       9      38 
+ Nader & Camejo                      45      14      28      19      31     177 
+ Badnarik & Campagna                 13       2       7       5       5      70 
+                                                                                
+                                  *WASH   *WAYN   *WEBS   *WHIT   *WOLF   *WOOD 
+ Bush & Cheney                    3,479   5,027   3,207   9,559   1,385   6,937 
+ Kerry & Edwards                  1,724   2,616   2,304   3,985   1,744   4,480 
+ Peroutka & Baldwin                   6       6       4      23       6       5 
+ Nader & Camejo                      24      31      29      55      18      60 
+ Badnarik & Campagna                  3       5       3       7       2      20 

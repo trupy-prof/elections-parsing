@@ -12,13 +12,14 @@ fun main() {
 //    File("input/kentucky/kentucky-counties.txt").bufferedWriter().use { w ->
 //        lines.forEach { it: String -> w.write("${if (it.length > 3) it.substring(0, 4).uppercase() else it.substring(0, 3).uppercase()},$it\n") }
 //    }
-    normalizeKentucky2008()
+    normalizeKentucky20042008(2004)
+    normalizeKentucky20042008(2008)
     for (year in listOf(2012, 2016, 2020)) {
         normalizeKentuckyCsv(year)
     }
     normalizeKentuckyCsv2024()
 
-    for (year in listOf(2008, 2012, 2016, 2020, 2024)) {
+    for (year in listOf(2004,2008, 2012, 2016, 2020, 2024)) {
         normalizeVirginiaCsv(year)
     }
 
@@ -27,13 +28,13 @@ fun main() {
 
 }
 
-fun normalizeKentucky2008() {
+fun normalizeKentucky20042008(year: Int) {
     // McCain & Palin                1,048,462
     // Obama & Biden                   751,985
     // Nader & Gonzalez                 15,378
     // Baldwin & Thornsberry             4,694
     // Barr & Root                       5,989
-    val lines = File("input/kentucky/kentucky-2008.txt").readLines()
+    val lines = File("input/kentucky/kentucky-$year.txt").readLines()
 
     val KENTUCKYCOUNTYMAP = File("input/kentucky/kentucky-counties.txt").readLines().map{
         it: String -> it.split(",") }.associate{ it[0] to it[1] }
@@ -42,7 +43,7 @@ fun normalizeKentucky2008() {
     var counties: List<String> = emptyList()
     var rowCount = 0
 
-    File("output/kentucky/2008-kentucky.csv").bufferedWriter().use { w ->
+    File("output/kentucky/$year-kentucky.csv").bufferedWriter().use { w ->
         for (raw in lines) {
             val line = raw.trimEnd()
             if (line.isBlank()) continue
@@ -68,12 +69,12 @@ fun normalizeKentucky2008() {
             val candidate = nameTokens.joinToString(" ").substringBefore("&").trim()
 
             counties.forEachIndexed { i, county ->
-                w.write("Kentucky,2008,$county County,$candidate,${votes[i]}\n")
+                w.write("Kentucky,$year,$county County,$candidate,${votes[i]}\n")
                 rowCount++
             }
         }
     }
-    println("Wrote $rowCount rows to output/kentucky/2008-kentucky.csv")
+    println("Wrote $rowCount rows to output/kentucky/$year-kentucky.csv")
 }
 
 fun normalizeKentuckyCsv2024() {
