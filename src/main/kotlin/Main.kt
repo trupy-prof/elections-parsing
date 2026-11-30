@@ -98,7 +98,7 @@ fun normalizeKentuckyCsv2012to2020(year: Int): Int {
 }
 
 fun normalizeKentuckyCsv2024(): Int {
-    val CANDIDATEMAP = mapOf(
+    val candidateMap = mapOf(
         "Donald J. TRUMP" to "Trump",
         "Kamala D. HARRIS" to "Harris",
         "Robert F. KENNEDY JR." to "Kennedy",
@@ -109,14 +109,14 @@ fun normalizeKentuckyCsv2024(): Int {
 
 
     val presidentCsv = File("input/kentucky/kentucky-2024.csv").readLines().map { it.split(",") }
-        .filter { it[2].startsWith("Pr") && it[4] in CANDIDATEMAP.keys}
+        .filter { it[2].startsWith("Pr") && it[4] in candidateMap.keys}
 
     val countyCandidateToVotesMap = presidentCsv.groupBy{ listOf(it[0], it[4]) }.mapValues {
             (_, rows) -> rows.sumOf { it[6].trim().toInt() }
     }
 
     File("output/kentucky/2024-kentucky.csv").bufferedWriter().use { w -> countyCandidateToVotesMap.forEach {
-        w.write("Kentucky,2024,${it.key[0]} County,${CANDIDATEMAP[it.key[1]]},${it.value}\n")
+        w.write("Kentucky,2024,${it.key[0]} County,${candidateMap[it.key[1]]},${it.value}\n")
     }}
 
     return countyCandidateToVotesMap.size
@@ -225,7 +225,7 @@ fun normalizeMarylandCsv2024(): Int {
         }
     }
 
-    presidentCsv.filter{(if (it[10].isBlank()) candidateRegex.find(it[7])?.value ?: it[7] else "Write-ins").equals("null")}.forEach{
+    presidentCsv.filter{ (if (it[10].isBlank()) candidateRegex.find(it[7])?.value ?: it[7] else "Write-ins") == "null" }.forEach{
         println(it)
     }
 
@@ -249,17 +249,19 @@ fun normalizeVirginiaCsv(year: Int) {
     val lines = File("input/virginia/$year-virginia.csv").readLines()
 
     var candidates = lines[0].split(",")
-    if (year == 2008) {
-        candidates = candidates.slice(2..(candidates.size - 4))
-            .map { it: String -> it.split(" ")[it.split(" ").indexOf("and") - 1] }
-    }
-    else if (year == 2024) {
-        candidates = candidates.slice(2..(candidates.size - 3))
-            .map { it: String -> it.split(" ").last() }
-    }
-    else {
-        candidates = candidates.slice(2..(candidates.size - 4))
-            .map { it: String -> it.split(" ").last() }
+    candidates = when (year) {
+        2008 -> {
+            candidates.slice(2..(candidates.size - 4))
+                .map { it: String -> it.split(" ")[it.split(" ").indexOf("and") - 1] }
+        }
+        2024 -> {
+            candidates.slice(2..(candidates.size - 3))
+                .map { it: String -> it.split(" ").last() }
+        }
+        else -> {
+            candidates.slice(2..(candidates.size - 4))
+                .map { it: String -> it.split(" ").last() }
+        }
     }
 
 //    val regex = "\s+-\s+([^()]+?)\s*\([^)]*\)\s*$".toRegex()
