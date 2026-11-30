@@ -11,9 +11,9 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
-    implementation("org.jetbrains.kotlinx:dataframe:1.0.0-rc02")
     // Source: https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib
     implementation("org.jetbrains.kotlin:kotlin-stdlib:2.4.21")
+    implementation("app.softwork:kotlinx-serialization-csv:0.0.23")
 }
 
 kotlin {
