@@ -1,9 +1,14 @@
 package org.example
 
+import org.apache.commons.csv.CSVFormat
+import org.apache.commons.csv.CSVParser
 import java.io.File
-import kotlin.collections.mapIndexed
-import kotlin.io.readLines
 import kotlin.text.isBlank
+
+val KENTUCKYCOUNTYMAP = File("input/kentucky/kentucky-counties.txt").readLines().map{
+        it: String -> it.split(",") }.associate{ it[0] to it[1] }
+
+//val MARYLANDCOUNTIESLIST = File("input/kentucky/kentucky-counties.txt").readLines()
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -12,32 +17,25 @@ fun main() {
 //    File("input/kentucky/kentucky-counties.txt").bufferedWriter().use { w ->
 //        lines.forEach { it: String -> w.write("${if (it.length > 3) it.substring(0, 4).uppercase() else it.substring(0, 3).uppercase()},$it\n") }
 //    }
-    normalizeKentucky20042008(2004)
-    normalizeKentucky20042008(2008)
-    for (year in listOf(2012, 2016, 2020)) {
-        normalizeKentuckyCsv(year)
-    }
-    normalizeKentuckyCsv2024()
 
-    for (year in listOf(2004,2008, 2012, 2016, 2020, 2024)) {
+
+    for (year in 2004..2024 step 4) {
+        normalizeKentuckyCsv(year)
         normalizeVirginiaCsv(year)
     }
 
-//    val marylandCountiesList = listOf("Allegany", "Anne Arundel", "Baltimore", "Calvert", "Caroline", "Carroll", "Cecil", "Charles", "Dorchester", "Frederick", "Garrett", "Harford", "Howard", "Kent", "Montgomery", "Prince George’s", "Queen Anne’s", "Saint Mary’s", "Somerset", "Talbot", "Washington", "Wicomico", "Worcester")
-//    val MARYLANDCOUNTYMAP = marylandCountiesList.mapIndexed{index: Int, it: String -> index+1 to it}.toMap()
-
+    normalizeMarylandCsv(2004)
+    normalizeMarylandCsv(2008)
+    normalizeMarylandCsv(2024)
 }
 
-fun normalizeKentucky20042008(year: Int) {
+fun normalizeKentucky20042008(year: Int): Int {
     // McCain & Palin                1,048,462
     // Obama & Biden                   751,985
     // Nader & Gonzalez                 15,378
     // Baldwin & Thornsberry             4,694
     // Barr & Root                       5,989
     val lines = File("input/kentucky/kentucky-$year.txt").readLines()
-
-    val KENTUCKYCOUNTYMAP = File("input/kentucky/kentucky-counties.txt").readLines().map{
-        it: String -> it.split(",") }.associate{ it[0] to it[1] }
 
     val headerRegex = Regex("\\*(\\w+)")
     var counties: List<String> = emptyList()
@@ -74,35 +72,10 @@ fun normalizeKentucky20042008(year: Int) {
             }
         }
     }
-    println("Wrote $rowCount rows to output/kentucky/$year-kentucky.csv")
+    return rowCount
 }
 
-fun normalizeKentuckyCsv2024() {
-    val CANDIDATEMAP = mapOf(
-        "Donald J. TRUMP" to "Trump",
-        "Kamala D. HARRIS" to "Harris",
-        "Robert F. KENNEDY JR." to "Kennedy",
-        "Shiva AYYADURAI" to "Ayyadurai",
-        "Chase OLIVER" to "Oliver",
-        "Write-ins" to "Write-ins"
-    )
-
-
-    val presidentCsv = File("input/kentucky/kentucky-2024.csv").readLines().map { it.split(",") }
-        .filter { it[2].equals("President") && it[4] in CANDIDATEMAP.keys}
-
-    val countyCandidateVotesMap = presidentCsv.groupBy{ listOf(it[0], it[4]) }.mapValues {
-        (_, rows) -> rows.sumOf { it[6].trim().toInt() }
-    }
-
-    File("output/kentucky/2024-kentucky.csv").bufferedWriter().use { w -> countyCandidateVotesMap.forEach {
-        w.write("Kentucky,2024,${it.key[0]} County,${CANDIDATEMAP[it.key[1]]},${it.value}\n")
-    }}
-
-    println("Wrote ${countyCandidateVotesMap.size} rows to output/kentucky/2024-kentucky.csv")
-}
-
-fun normalizeKentuckyCsv(year: Int) {
+fun normalizeKentuckyCsv2012to2020(year: Int): Int {
 //    Regex("""\b[A-Z]{2,}\b""").find(line)
     val lines = File("input/kentucky/kentucky-$year.csv").readLines()
 
@@ -121,20 +94,155 @@ fun normalizeKentuckyCsv(year: Int) {
             w.write("Kentucky,$year,${counties[ri]} County," + "${candidates[ci]},$it\n")
     } } }
 
-    println("Wrote ${counties.size*candidates.size} rows to output/kentucky/$year-kentucky.csv")
+    return counties.size*candidates.size
 }
 
+fun normalizeKentuckyCsv2024(): Int {
+    val CANDIDATEMAP = mapOf(
+        "Donald J. TRUMP" to "Trump",
+        "Kamala D. HARRIS" to "Harris",
+        "Robert F. KENNEDY JR." to "Kennedy",
+        "Shiva AYYADURAI" to "Ayyadurai",
+        "Chase OLIVER" to "Oliver",
+        "Write-ins" to "Write-ins"
+    )
 
-fun normalizeMarylandCsv2008() {
 
+    val presidentCsv = File("input/kentucky/kentucky-2024.csv").readLines().map { it.split(",") }
+        .filter { it[2].startsWith("Pr") && it[4] in CANDIDATEMAP.keys}
+
+    val countyCandidateToVotesMap = presidentCsv.groupBy{ listOf(it[0], it[4]) }.mapValues {
+            (_, rows) -> rows.sumOf { it[6].trim().toInt() }
+    }
+
+    File("output/kentucky/2024-kentucky.csv").bufferedWriter().use { w -> countyCandidateToVotesMap.forEach {
+        w.write("Kentucky,2024,${it.key[0]} County,${CANDIDATEMAP[it.key[1]]},${it.value}\n")
+    }}
+
+    return countyCandidateToVotesMap.size
 }
 
-fun normalizeMarylandCsv2024() {
+fun normalizeKentuckyCsv(year: Int) {
+    println("Wrote ${when (year) {
+        2004, 2008 -> normalizeKentucky20042008(year)
+        2024 -> normalizeKentuckyCsv2024()
+        else -> normalizeKentuckyCsv2012to2020(year)
+    }} rows to output/kentucky/$year-kentucky.csv")
+}
 
+fun normalizeMarylandCsv2004(year: Int): Int {
+    val voteRegex = Regex("""[\d,]+""")
+    val candidateRegex = Regex("""\s+""")
+    var candidates = emptyList<String>()
+
+    val rows: List<String> = buildList {
+        File("input/maryland/maryland-$year.csv").forEachLine { line ->
+            val cells = line.split(';').map { it.trim() }
+
+            when (cells[0]) {
+                "Total", "Totals" -> return@forEachLine
+                "County" -> {
+                    candidates = cells.drop(1).map { header ->
+                        when {
+                            header.contains("Write") -> "Write-ins"
+                            header.contains('/') -> header.substringBefore('/').trim().split(candidateRegex).last()
+                            else -> header.trim().split(candidateRegex).dropLast(3).last()
+                        }
+                    }
+                    return@forEachLine
+                }
+            }
+
+            val county = cells[0]
+            cells.drop(1)
+                .mapIndexed { i, cell -> candidates[i] to voteRegex.find(cell)!!.value.replace(",", "").toInt() }
+                .groupingBy { it.first }
+                .fold(0) { acc, pair -> acc + pair.second }
+                .forEach { (name, total) -> add("Maryland,$year,$county,$name,$total") }
+        }
+    }
+
+    File("output/maryland/$year-maryland.csv").writeText(rows.joinToString("\n", postfix = "\n"))
+    return rows.size
+}
+
+fun normalizeMarylandCsv2008(year: Int): Int {
+    val voteRegex = Regex("""[\d,]+""")
+    val candidateRegex = Regex("""\s+""")
+    var candidates = emptyList<String>()
+
+    val rows: List<String> = buildList {
+        File("input/maryland/maryland-$year.csv").forEachLine { line ->
+            val cells = line.split(';').map { it.trim() }
+
+            when (cells[0]) {
+                "Total", "Totals" -> return@forEachLine
+                "County" -> {
+                    candidates = cells.drop(1).map { header ->
+                        when {
+                            header.contains("Write") -> "Write-ins"
+                            header.startsWith("Other") -> "Write-ins"
+                            header.contains('/') -> header.substringBefore('/').trim().split(candidateRegex).last()
+                            else -> header.trim().split(candidateRegex).dropLast(3).last()
+                        }
+                    }
+                    return@forEachLine
+                }
+            }
+
+            val county = cells[0]
+            cells.drop(1)
+                .mapIndexed { i, cell -> candidates[i] to voteRegex.find(cell)!!.value.replace(",", "").toInt() }
+                .groupingBy { it.first }
+                .fold(0) { acc, pair -> acc + pair.second }
+                .forEach { (name, total) -> add("""Maryland,$year,${if (county.endsWith("ty")) county else "$county County"},$name,$total""") }
+        }
+    }
+
+    File("output/maryland/$year-maryland.csv").writeText(rows.joinToString("\n", postfix = "\n"))
+    return rows.size
+}
+
+fun normalizeMarylandCsv2012to2020(year: Int): Int {
+    return 0
+}
+
+fun normalizeMarylandCsv2024(): Int {
+    val candidateRegex = Regex("""(\S+)(?=\s+and\s|,\s*Jr\.)""")
+
+    val presidentCsv: List<List<String>> =
+        File("input/maryland/maryland-2024.csv").reader().use { reader ->
+            CSVParser.parse(reader, CSVFormat.DEFAULT).records
+                .map { record -> record.toList() }
+                .filter { row -> row[5].startsWith("President -") }
+        }
+
+    val countyCandidateToVotesMap = presidentCsv.groupBy{ listOf(it[1], if (it[10].isBlank()) candidateRegex.find(it[7])?.value else "Write-ins") }.mapValues {
+        (_, rows) -> rows.sumOf {
+            it.slice(11..20 step 2).sumOf { value ->
+                value.trim().toIntOrNull() ?: 0
+            }
+        }
+    }
+
+    presidentCsv.filter{(if (it[10].isBlank()) candidateRegex.find(it[7])?.value ?: it[7] else "Write-ins").equals("null")}.forEach{
+        println(it)
+    }
+
+    File("output/maryland/2024-maryland.csv").bufferedWriter().use { w -> countyCandidateToVotesMap.forEach {
+        w.write("Maryland,2024,${it.key[0]},${it.key[1]},${it.value}\n")
+    }}
+
+    return countyCandidateToVotesMap.size
 }
 
 fun normalizeMarylandCsv(year: Int) {
-
+    println("Wrote ${when (year) {
+        2004 -> normalizeMarylandCsv2004(year)
+        2008 -> normalizeMarylandCsv2008(year)    
+        2024 -> normalizeMarylandCsv2024()
+        else -> normalizeMarylandCsv2012to2020(year)
+    }} rows to output/maryland/$year-maryland.csv")
 }
 
 fun normalizeVirginiaCsv(year: Int) {
