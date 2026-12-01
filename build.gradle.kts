@@ -14,6 +14,7 @@ dependencies {
     // Source: https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib
     implementation("org.jetbrains.kotlin:kotlin-stdlib:2.4.21")
     implementation("app.softwork:kotlinx-serialization-csv:0.0.23")
+    implementation("org.apache.commons:commons-csv:1.14.1")
 }
 
 kotlin {

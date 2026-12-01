@@ -8,7 +8,7 @@ import kotlin.text.isBlank
 val KENTUCKYCOUNTYMAP = File("input/kentucky/kentucky-counties.txt").readLines().map{
         it: String -> it.split(",") }.associate{ it[0] to it[1] }
 
-//val MARYLANDCOUNTIESLIST = File("input/kentucky/kentucky-counties.txt").readLines()
+val MARYLANDCOUNTIESLIST = File("input/maryland/maryland-counties.txt").readLines()
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -21,12 +21,13 @@ fun main() {
 
     for (year in 2004..2024 step 4) {
         normalizeKentuckyCsv(year)
+        normalizeMarylandCsv(year)
         normalizeVirginiaCsv(year)
     }
+}
 
-    normalizeMarylandCsv(2004)
-    normalizeMarylandCsv(2008)
-    normalizeMarylandCsv(2024)
+fun combineAll(years: IntProgression, states: List<String>) {
+
 }
 
 fun normalizeKentucky20042008(year: Int): Int {
@@ -204,7 +205,24 @@ fun normalizeMarylandCsv2008(year: Int): Int {
 }
 
 fun normalizeMarylandCsv2012to2020(year: Int): Int {
-    return 0
+    val candidateRegex = Regex("""([^\s,]+)\s*(?:,|$)""")
+
+    val presidentCsv: List<List<String>> =
+        File("input/maryland/maryland-$year.csv").reader().use { reader ->
+            CSVParser.parse(reader, CSVFormat.DEFAULT).records
+                .map { it.toList() }
+                .filter { it[7].startsWith("President -") }
+        }
+
+    val countyCandidateToVotesMap = presidentCsv.groupBy{
+        listOf(it[0], if (it[10].isBlank()) candidateRegex.find(it[5])?.groupValues?.get(1) ?: it[7] else "Write-ins")
+    }.mapValues { (_, rows) -> rows.sumOf { (if (year == 2024)  it[21] else it[11]).toIntOrNull() ?: 0 } }
+
+    File("output/maryland/$year-maryland.csv").bufferedWriter().use { w -> countyCandidateToVotesMap.forEach { (key, vote) ->
+        w.write("Maryland,$year,${MARYLANDCOUNTIESLIST[key[0].toInt() - 1]},${key[1]},${vote}\n")
+    }}
+
+    return countyCandidateToVotesMap.size
 }
 
 fun normalizeMarylandCsv2024(): Int {
@@ -223,10 +241,6 @@ fun normalizeMarylandCsv2024(): Int {
                 value.trim().toIntOrNull() ?: 0
             }
         }
-    }
-
-    presidentCsv.filter{ (if (it[10].isBlank()) candidateRegex.find(it[7])?.value ?: it[7] else "Write-ins") == "null" }.forEach{
-        println(it)
     }
 
     File("output/maryland/2024-maryland.csv").bufferedWriter().use { w -> countyCandidateToVotesMap.forEach {
